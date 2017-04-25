@@ -22,21 +22,21 @@ Click on Start MySQL Server and watch the status go Green "Running"
 - Open a Terminal windows
 and you do the following:
 
-# sudo .
+### sudo .
 
 when the key sign comes asking for a password, type your Mac's password here
 then
 
-# cd /usr/local/mysql/bin
+### cd /usr/local/mysql/bin
 
 and then
 
-# ./mysql -u root -p
+### ./mysql -u root -p
 
 type the installation temporary password to login 
 Once in, you need to change the password to a password that makes sense to you by:
 
-# ALTER USER 'root'@'localhost' IDENTIFIED BY 'MyNewPass';
+### ALTER USER 'root'@'localhost' IDENTIFIED BY 'MyNewPass';
 
 of course replace the MyNerPass, with a password to wish to give it.
 You're set. 
