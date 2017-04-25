@@ -29,6 +29,8 @@ then
 
 **cd /usr/local/mysql/bin**
 
+and then
+
 ** ./mysql -u root -p**
 
 type the installation temporary password to login 
